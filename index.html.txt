@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>happy new year</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Cairo;background:#5a0f14 url('bg.jpg') center/cover fixed;color:#5a2a1a;text-align:center;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;background:rgba(90,15,20,.84);z-index:-1}
+.snow{position:fixed;inset:0;pointer-events:none;color:#fff;opacity:.7;z-index:5}
+.page{display:none;min-height:100vh;padding:30px 15px 90px;align-items:center;justify-content:center;flex-direction:column}
+.page.active{display:flex}
+.card{background:#fff3d6;max-width:430px;width:100%;padding:30px 22px;border-radius:20px;border:2px dashed #d9b48a;line-height:1.7}
+h1{font-family:'Great Vibes';font-size:44px;font-weight:400;margin:10px}
+h2{color:#ffd98a}input{width:90%;padding:14px;border-radius:30px;border:1px solid #ddd;font-size:18px;text-align:center}
+button{background:#8b1e24;color:#fff;border:0;padding:14px 35px;border-radius:30px;font-size:17px;margin-top:18px;cursor:pointer;font-family:Cairo}
+.heart{width:170px;height:170px;object-fit:cover;border-radius:50%;border:8px solid #d92323}
+.photo{background:#fff;padding:10px 10px 25px;max-width:390px;width:100%;border-radius:12px}
+.photo img{width:100%;max-height:62vh;object-fit:cover;border-radius:8px}
+.tree{font-size:200px;line-height:1;position:relative;width:300px}
+.orn{width:58px;height:58px;object-fit:cover;border-radius:50%;border:3px solid gold;cursor:pointer;margin:5px}
+.placed{position:absolute;width:52px;height:52px;border-radius:50%;object-fit:cover;border:3px solid gold}
+.count{display:flex;gap:7px;justify-content:center;flex-wrap:wrap}.count div{background:#3d0a0e;color:#fff;padding:14px 8px;border-radius:12px;min-width:74px}
+#yt{position:fixed;width:1px;height:1px;opacity:0;pointer-events:none}
+.dots{position:fixed;bottom:18px;left:0;right:0;color:#ffd98a;letter-spacing:5px;z-index:6}
+</style></head><body>
+<div class="snow" id="snow"></div><div id="yt"></div>
+
+<section class="page active"><div class="card">
+<div>2027</div><img class="heart" src="bg.jpg">
+<h1>happy new year</h1><p>كل اللي بينا السنة دي هنا</p>
+<input id="pass" type="password" inputmode="numeric" placeholder="Password">
+<br><button onclick="unlock()">🔒 Unlock</button>
+</div></section>
+
+<section class="page"><div class="card"><h1>my fav person</h1>
+<p>To my favorite person,</p>
+<p>A new year’s about to start and I just wanna tell you I’m so happy we’re together, that you’re always here, and that we stay together forever ‘cause your presence really makes a difference to me. I wanna live with you and make even better memories than the ones we already have.</p>
+<p>I don’t know what this year’s got in store for us, but honestly I just wanna live it with you, be the reason you smile and feel happy every year. You’re the best thing that ever happened to me and the closest person to my heart.</p>
+<p>I pray this year’s sweet for you, that you get everything you want and dream of, that we stay together and get even closer, and that by the end of this year I’m engaged to you. Say amen.</p>
+<p>And last thing… I love you sooo much ❤️</p>
+<button onclick="next()">التالي ❤️</button></div></section>
+
+<section class="page">
+<h2>زيني شجرتنا 🎄</h2>
+<p style="color:#fff">كل زينة فيهم جواها يوم بينا مش هننساه، دوسي عليهم</p>
+<div class="tree" id="tree">🎄</div><div id="box"></div>
+<button onclick="next()">التالي ❤️</button></section>
+
+<section class="page"><div class="photo"><img src="photo1.jpg"><p>First time seeing you this year</p></div><button onclick="next()">التالي ❤️</button></section>
+<section class="page"><div class="photo"><img src="photo2.jpg"><p>First pic you sent me this year</p></div><button onclick="next()">التالي ❤️</button></section>
+<section class="page"><div class="photo"><img src="photo3.jpg"><p>Coffee time</p></div><button onclick="next()">التالي ❤️</button></section>
+<section class="page"><div class="photo"><img src="photo4.jpg"><p>Our first date this year</p></div><button onclick="next()">التالي ❤️</button></section>
+<section class="page"><div class="photo"><img src="photo5.jpg"><p>Our first anniversary</p></div><button onclick="next()">التالي ❤️</button></section>
+<section class="page"><div class="photo"><img src="photo6.jpg"><p>Our first date</p></div><button onclick="next()">التالي ❤️</button></section>
+
+<section class="page">
+<h2>بعارفك بقالي</h2><div class="count" id="count1"></div>
+<h2>مع بعض بقالنا</h2><div class="count" id="count2"></div>
+<p style="color:#fff">وكل ثانية بتعدي بحبك أكتر</p>
+<button onclick="next()">التالي ❤️</button></section>
+
+<section class="page"><div class="card"><h3>تواريخ مش هننساها</h3>
+<p>10 April 2025<br>First time I've seen u in 4 years</p><hr>
+<p>9 December 2025<br>First time we went out together in 4 years</p><hr>
+<p>12 December 2025<br>The day you gave me another chance</p><hr>
+<p>25 February 2026<br>First time we got lost together</p><hr>
+<p>12 March 2026<br>First time I told u face to face that I wanna marry u, 'cause I was scared of losing u</p><hr>
+<p>27 March 2026<br>Our first date</p><hr>
+<p>9 April 2026<br>First anniversary of seeing you</p>
+<button onclick="next()">التالي ❤️</button></div></section>
+
+<section class="page"><div class="card">
+<img class="heart" src="bg.jpg"><h1>happy new year</h1>
+<p>love you all! merry christmas 🎄❤️</p>
+<button onclick="go(1)">شوفيها من الأول تاني</button>
+</div></section>
+
+<div class="dots" id="dots"></div>
+<script>
+let cur=0;const pages=document.querySelectorAll('.page');
+function go(n){pages[cur].classList.remove('active');cur=n;pages[cur].classList.add('active');
+window.scrollTo(0,0);
+document.getElementById('dots').textContent='●'.repeat(cur+1)+'○'.repeat(pages.length-cur-1)}
+function next(){if(cur<pages.length-1)go(cur+1)}
+function unlock(){
+ if(document.getElementById('pass').value!=="4074"){alert('الباسورد غلط');return}
+ document.getElementById('yt').innerHTML='<iframe width="1" height="1" src="https://www.youtube.com/embed/k7fihig4u0Y?autoplay=1&loop=1&playlist=k7fihig4u0Y" allow="autoplay"></iframe>';
+ next();
+}
+["photo1.jpg","photo2.jpg","photo3.jpg","photo4.jpg","photo5.jpg","photo6.jpg","bg.jpg"].forEach((src,i)=>{
+ let im=document.createElement('img');im.src=src;im.className='orn';
+ im.onclick=()=>{let c=im.cloneNode();c.className='placed';
+ c.style.left=(28+(i%3)*22)+'%';c.style.top=(18+i*11)+'%';
+ document.getElementById('tree').appendChild(c);im.remove()};
+ document.getElementById('box').appendChild(im);
+});
+function show(id,start){let d=Date.now()-start;
+ document.getElementById(id).innerHTML=`<div>${Math.floor(d/864e5)}<br>يوم</div><div>${Math.floor(d/36e5)%24}<br>ساعة</div><div>${Math.floor(d/6e4)%60}<br>دقيقة</div><div>${Math.floor(d/1e3)%60}<br>ثانية</div>`}
+setInterval(()=>{show('count1',new Date("2017-02-09"));show('count2',new Date("2025-04-10"))},1000);
+for(let i=0;i<60;i++){let s=document.createElement('div');s.textContent='❄';
+s.style.cssText=`position:absolute;left:${Math.random()*100}%;top:${Math.random()*100}%;font-size:${8+Math.random()*14}px`;
+document.getElementById('snow').appendChild(s)}
+go(0);
+</script></body></html>
